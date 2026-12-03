@@ -1,0 +1,6 @@
+{
+  "name": "Purvi Collection",
+  "description": "Handcrafted Indian fine jewelry showcase featuring kundan, polki, temple gold, and bridal heirlooms with direct WhatsApp concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
